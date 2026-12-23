@@ -85,14 +85,14 @@ footer{background:var(--green-dark);color:#f4f1e8;border-top:3px solid #c9a84a}
 .footer-inner a{transition:color .25s ease,transform .25s ease;transform-origin:left}
 .footer-inner a:hover{color:#d6b45a;transform:translateX(5px)}
 .copyright{text-align:center;border-top:1px solid rgba(214,180,90,.35);margin:0;padding:16px;color:#d8d5cb}
-.order-dialog{border:0;border-radius:18px;padding:0;width:min(460px,calc(100% - 32px));box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.order-dialog{border:0;border-radius:18px;padding:0;width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.35)}
 .order-dialog::backdrop{background:rgba(0,0,0,.55)}
-.order-dialog form{position:relative;padding:32px;display:grid;gap:10px}
+.order-dialog form{position:relative;padding:32px;display:grid;gap:10px;min-width:0}
 .order-dialog h2{margin:0 30px 4px 0;font-family:Georgia,serif}
 #selected-format{margin:0 0 8px;color:var(--green);font-weight:700}
-.order-dialog input{border:1px solid #bbb;border-radius:8px;padding:11px}
+.order-dialog input{width:100%;min-width:0;border:1px solid #bbb;border-radius:8px;padding:11px;font-size:16px}
 .dialog-close{position:absolute;right:16px;top:12px;border:0;background:none;font-size:28px;cursor:pointer}
-.whatsapp-submit{border:0;border-radius:999px;background:#25d366;color:#fff;padding:13px;font-weight:800;margin-top:12px;cursor:pointer}
+.whatsapp-submit{border:0;border-radius:999px;background:#25d366;color:#fff;padding:13px;font-weight:800;margin-top:12px;cursor:pointer;width:100%}
 .whatsapp-cart{position:fixed;right:24px;bottom:24px;z-index:40;width:68px;height:68px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.38);transition:transform .25s ease,box-shadow .25s ease}
 .whatsapp-cart:hover{transform:translateY(-5px) scale(1.06);box-shadow:0 16px 34px rgba(37,211,102,.48)}
 .whatsapp-cart svg{width:34px;height:34px;fill:#fff}
@@ -121,4 +121,7 @@ body.dark-theme .theme-toggle{background:#181818}
 }
 @media(max-width:500px){
   .header-inner{height:74px}.mobile-menu nav{top:74px}.brand img{height:58px}.hero{height:380px}.hero-content h1{font-size:36px}.section{padding-top:55px;padding-bottom:55px}.section>h2{font-size:34px}.contact-links{flex-direction:column}.carousel-track figure{width:82vw}.carousel-control{display:none}.whatsapp-cart{right:16px;bottom:16px;width:62px;height:62px}
+  .order-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px);border-radius:14px}
+  .order-dialog form{padding:24px 20px 20px;gap:8px}
+  .order-dialog h2{font-size:24px;margin-right:26px}
 }
