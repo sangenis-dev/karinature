@@ -8,6 +8,16 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div id="page-loader" class="page-loader" role="status" aria-label="Chargement du site Kari'Nature">
+    <div class="loader-content">
+      <div class="loader-logo-wrap">
+        <span class="loader-ring"></span>
+        <img src="assets/images/logo-transparent.png" alt="" class="loader-logo">
+      </div>
+      <p>Kari'Nature</p>
+      <div class="loader-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner">
       <a href="#accueil" class="brand" aria-label="Kari'Nature, accueil">
@@ -144,6 +154,17 @@
   </a>
 
   <script>
+    document.documentElement.classList.add('loader-active');
+    const pageLoader = document.getElementById('page-loader');
+    const hideLoader = () => {
+      if (!pageLoader || pageLoader.classList.contains('is-hidden')) return;
+      pageLoader.classList.add('is-hidden');
+      document.documentElement.classList.remove('loader-active');
+      window.setTimeout(() => pageLoader.remove(), 850);
+    };
+    window.addEventListener('load', () => window.setTimeout(hideLoader, 650));
+    window.setTimeout(hideLoader, 4000);
+
     const themeToggle = document.getElementById('theme-toggle');
     const themeIcon = themeToggle.querySelector('.theme-icon');
     const applyTheme = theme => {
