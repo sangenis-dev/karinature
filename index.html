@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Kari'Nature | Beurre de karité bio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#accueil" class="brand" aria-label="Kari'Nature, accueil">
+        <img src="assets/images/logo-transparent.png" alt="Kari'Nature">
+      </a>
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#produits">Nos produits</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Passer en mode sombre" title="Changer le thème">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+      </button>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Navigation mobile">
+          <a href="#produits">Nos produits</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero" aria-label="Présentation Kari'Nature">
+      <div class="hero-slide active" style="background-image:url('assets/images/boutique.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('assets/images/beurre_de_karite.jpg')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>La pureté de la nature, la beauté en héritage.</h1>
+        <p>Beurre de karité bio, sans mélange, pour la peau et les cheveux.</p>
+        <a class="hero-button" href="#produits">Découvrir nos formats</a>
+      </div>
+    </section>
+
+    <section id="produits" class="section products-section">
+      <h2>Nos produits</h2>
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="assets/images/pot_200f.jpeg" alt="Pot Kari'Nature 200 F">
+          <h3>Format découverte</h3>
+          <p class="price">200 F CFA</p>
+          <p class="product-description">Un petit format pratique pour découvrir Kari'Nature.</p>
+          <button class="order-button" type="button" data-format="Format découverte - 200 F CFA">Commander ce format</button>
+        </article>
+        <article class="product-card">
+          <img src="assets/images/pot_300f.jpeg" alt="Pot Kari'Nature 300 F">
+          <h3>Format classique</h3>
+          <p class="price">300 F CFA</p>
+          <p class="product-description">Le format idéal pour intégrer le karité à votre routine.</p>
+          <button class="order-button" type="button" data-format="Format classique - 300 F CFA">Commander ce format</button>
+        </article>
+        <article class="product-card">
+          <img src="assets/images/pot_500f.jpeg" alt="Pot Kari'Nature 500 F">
+          <h3>Format généreux</h3>
+          <p class="price">500 F CFA</p>
+          <p class="product-description">Pour profiter plus longtemps du produit.</p>
+          <button class="order-button" type="button" data-format="Format généreux - 500 F CFA">Commander ce format</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="galerie" class="section gallery-section">
+      <h2>Galerie</h2>
+      <div class="carousel" aria-label="Carrousel de la galerie">
+        <button class="carousel-control previous" type="button" aria-label="Image précédente">‹</button>
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <figure><img src="assets/images/visage.jpg" alt="Visage" loading="lazy"><figcaption>Visage</figcaption></figure>
+            <figure><img src="assets/images/cheveux.jpg" alt="Cheveux" loading="lazy"><figcaption>Cheveux</figcaption></figure>
+            <figure><img src="assets/images/corps.jpg" alt="Corps" loading="lazy"><figcaption>Corps</figcaption></figure>
+            <figure><img src="assets/images/briller_votre_peau.jpg" alt="Peau éclatante" loading="lazy"><figcaption>Peau éclatante</figcaption></figure>
+            <figure><img src="assets/images/tresor_naturel.jpg" alt="Un trésor naturel" loading="lazy"><figcaption>Un trésor naturel</figcaption></figure>
+            <figure><img src="assets/images/main.jpg" alt="Mains" loading="lazy"><figcaption>Mains</figcaption></figure>
+            <figure><img src="assets/images/peau.jpg" alt="Douceur de la peau" loading="lazy"><figcaption>Douceur de la peau</figcaption></figure>
+            <figure><img src="assets/images/soin_cheveux.jpg" alt="Soin des cheveux" loading="lazy"><figcaption>Soin des cheveux</figcaption></figure>
+            <figure><img src="assets/images/beurre_de_karite.jpg" alt="Beurre de karité" loading="lazy"><figcaption>Beurre de karité</figcaption></figure>
+          </div>
+        </div>
+        <button class="carousel-control next" type="button" aria-label="Image suivante">›</button>
+      </div>
+      <div class="videos">
+        <video controls playsinline preload="metadata"><source src="assets/videos/KariNature_promo_9x16_musique.mp4#t=0.5" type="video/mp4"></video>
+        <video controls playsinline preload="metadata"><source src="assets/videos/karinature_harmattan_v1.mp4#t=0.5" type="video/mp4"></video>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <h2>Contact</h2>
+      <p>Écrivez-nous pour poser vos questions et confirmer votre commande.</p>
+      <div class="contact-links">
+        <a href="https://wa.me/2290153302592">+229 01 53 30 25 92</a>
+        <a href="https://wa.me/2290161252759">+229 01 61 25 27 59</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <img src="assets/images/logo-transparent.png" alt="Kari'Nature">
+      <div>
+        <h2>À propos</h2>
+        <p>Kari'Nature valorise le beurre de karité et les gestes de soin inspirés par la nature.</p>
+      </div>
+      <div>
+        <h2>Navigation</h2>
+        <a href="#produits">Nos produits</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Kari'Nature. Tous droits réservés.</p>
+  </footer>
+
+  <dialog id="order-dialog" class="order-dialog">
+    <form id="order-form">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <h2>Finaliser votre commande</h2>
+      <p id="selected-format"></p>
+      <label for="quantity">Quantité</label>
+      <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+      <label for="delivery-zone">Zone de livraison</label>
+      <input id="delivery-zone" name="delivery-zone" type="text" placeholder="Ex. Cotonou, Akpakpa" required>
+      <button class="whatsapp-submit" type="submit">Continuer sur WhatsApp</button>
+    </form>
+  </dialog>
+
+  <a id="whatsapp-cart" class="whatsapp-cart" href="https://wa.me/2290153302592" target="_blank" rel="noopener" aria-label="Ouvrir la commande WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2ZM1 2v2h2l3.6 7.59-1.35 2.45A2 2 0 0 0 7 17h12v-2H7.42a.25.25 0 0 1-.22-.37L8.1 13h7.45a2 2 0 0 0 1.75-1.03l3.58-6.47A1 1 0 0 0 20 4H5.21l-.94-2H1Zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2Z"/>
+    </svg>
+    <span class="cart-badge" aria-live="polite">0</span>
+  </a>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = themeToggle.querySelector('.theme-icon');
+    const applyTheme = theme => {
+      document.body.classList.toggle('dark-theme', theme === 'dark');
+      themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre');
+      themeToggle.setAttribute('title', theme === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre');
+      themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
+    };
+    let savedTheme = 'light';
+    try {
+      savedTheme = localStorage.getItem('kari-theme') || 'light';
+    } catch (_) {}
+    applyTheme(savedTheme);
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+      try {
+        localStorage.setItem('kari-theme', nextTheme);
+      } catch (_) {}
+    });
+
+    document.querySelectorAll('.mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => link.closest('details').open = false);
+    });
+
+    const heroSlides = [...document.querySelectorAll('.hero-slide')];
+    let heroIndex = 0;
+    setInterval(() => {
+      heroSlides[heroIndex].classList.remove('active');
+      heroIndex = (heroIndex + 1) % heroSlides.length;
+      heroSlides[heroIndex].classList.add('active');
+    }, 5000);
+
+    const viewport = document.querySelector('.carousel-viewport');
+    const track = document.querySelector('.carousel-track');
+    const moveCarousel = direction => {
+      const card = track.querySelector('figure');
+      if (!card) return;
+      const gap = parseFloat(getComputedStyle(track).gap) || 0;
+      const atEnd = viewport.scrollLeft + viewport.clientWidth >= viewport.scrollWidth - 5;
+      if (direction > 0 && atEnd) {
+        viewport.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        viewport.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+      }
+    };
+    document.querySelector('.carousel-control.previous').addEventListener('click', () => moveCarousel(-1));
+    document.querySelector('.carousel-control.next').addEventListener('click', () => moveCarousel(1));
+    setInterval(() => moveCarousel(1), 4000);
+
+    const dialog = document.getElementById('order-dialog');
+    const form = document.getElementById('order-form');
+    const selectedFormat = document.getElementById('selected-format');
+    const whatsappCart = document.getElementById('whatsapp-cart');
+    const cartBadge = whatsappCart.querySelector('.cart-badge');
+    let cartQuantity = 0;
+    let cartSummary = '';
+    let format = '';
+
+    document.querySelectorAll('.order-button').forEach(button => {
+      button.addEventListener('click', () => {
+        format = button.dataset.format;
+        selectedFormat.textContent = format;
+        dialog.showModal();
+      });
+    });
+    document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const quantity = document.getElementById('quantity').value;
+      const zone = document.getElementById('delivery-zone').value.trim();
+      const message = `Bonjour Kari'Nature, je souhaite commander : ${format}. Quantité : ${quantity}. Zone de livraison : ${zone}.`;
+      cartQuantity += Number(quantity);
+      cartSummary = cartSummary
+        ? `${cartSummary}\n${format} - Quantité : ${quantity} - Zone : ${zone}`
+        : `${format} - Quantité : ${quantity} - Zone : ${zone}`;
+      cartBadge.textContent = cartQuantity;
+      whatsappCart.href = `https://wa.me/2290153302592?text=${encodeURIComponent(`Bonjour Kari'Nature, ma commande : ${cartSummary}.`)}`;
+      window.open(`https://wa.me/2290153302592?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
