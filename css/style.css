@@ -36,10 +36,10 @@ html.loader-active,html.loader-active body{overflow:hidden}
 .theme-toggle{width:42px;height:42px;margin-left:24px;border:1px solid rgba(214,180,90,.72);border-radius:50%;background:rgba(255,255,255,.08);color:#d6b45a;font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease}
 .theme-toggle:hover{transform:rotate(12deg) scale(1.08);background:#d6b45a;color:var(--green-dark)}
 .theme-toggle:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.hero{position:relative;height:650px;overflow:hidden;display:grid;place-items:center;color:#fff}
-.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.2s ease,transform 6s ease}
+.hero{position:relative;height:540px;overflow:hidden;display:grid;place-items:center;color:#fff}
+.hero-slide{position:absolute;inset:0;background-color:#0d3420;background-size:contain;background-position:center;background-repeat:no-repeat;opacity:0;transform:scale(1.02);transition:opacity 1.2s ease,transform 6s ease}
 .hero-slide.active{opacity:1;transform:scale(1)}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,37,22,.78),rgba(8,37,22,.35))}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,37,22,.72),rgba(8,37,22,.28))}
 .hero-content{position:relative;z-index:2;width:min(1120px,calc(100% - 40px));text-align:left}
 .hero-content h1{max-width:760px;margin:0;font-family:Georgia,serif;font-size:58px;line-height:1.05}
 .hero-content p{max-width:600px;margin:22px 0;font-size:20px}
@@ -70,7 +70,7 @@ html.loader-active,html.loader-active body{overflow:hidden}
 .carousel-control{position:absolute;z-index:2;top:120px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--green);font-size:32px;line-height:1;box-shadow:0 3px 14px rgba(0,0,0,.2);cursor:pointer;transition:transform .2s ease,background .2s ease}
 .carousel-control:hover{transform:scale(1.12);background:var(--lime)}
 .carousel-control.previous{left:-18px}.carousel-control.next{right:-18px}
-.videos{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;gap:24px;margin-top:30px}
+.videos{display:grid;grid-template-columns:repeat(2,max-content);justify-content:center;justify-items:center;gap:24px;margin-top:30px;width:100%}
 .videos video{width:280px;aspect-ratio:9/16;border-radius:16px;background:#000}
 .contact-section{text-align:center}
 .contact-section p{color:#686861}
@@ -114,11 +114,11 @@ body.dark-theme .theme-toggle{background:#181818}
 
 @media(max-width:800px){
   .desktop-nav{display:none}.theme-toggle{margin-left:auto;margin-right:14px}.mobile-menu{display:block}.mobile-menu summary{cursor:pointer;font-weight:800}.mobile-menu nav{position:absolute;left:0;right:0;top:82px;background:var(--green-dark);color:#fff;padding:10px 20px 20px;border-top:1px solid rgba(214,180,90,.35);box-shadow:0 10px 16px rgba(13,52,32,.25)}.mobile-menu nav a{display:block;padding:12px 0}.mobile-menu nav a:hover{color:#d6b45a}
-  .hero{height:560px}.hero-content h1{font-size:42px}.hero-content p{font-size:18px}
+  .hero{height:470px}.hero-content h1{font-size:42px}.hero-content p{font-size:18px}
   .products-grid{grid-template-columns:1fr}.carousel-control.previous{left:4px}.carousel-control.next{right:4px}
-  .videos{grid-template-columns:1fr}.videos video{width:min(280px,85vw)}
+  .videos{grid-template-columns:1fr;justify-content:center;justify-items:center}.videos video{width:min(280px,85vw);margin-left:auto;margin-right:auto}
   .footer-inner{grid-template-columns:1fr}
 }
 @media(max-width:500px){
-  .header-inner{height:74px}.mobile-menu nav{top:74px}.brand img{height:58px}.hero{height:520px}.hero-content h1{font-size:36px}.section{padding-top:55px;padding-bottom:55px}.section>h2{font-size:34px}.contact-links{flex-direction:column}.carousel-track figure{width:82vw}.carousel-control{display:none}.whatsapp-cart{right:16px;bottom:16px;width:62px;height:62px}
+  .header-inner{height:74px}.mobile-menu nav{top:74px}.brand img{height:58px}.hero{height:430px}.hero-content h1{font-size:36px}.section{padding-top:55px;padding-bottom:55px}.section>h2{font-size:34px}.contact-links{flex-direction:column}.carousel-track figure{width:82vw}.carousel-control{display:none}.whatsapp-cart{right:16px;bottom:16px;width:62px;height:62px}
 }
